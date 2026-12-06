@@ -1,0 +1,6 @@
+# jyo studio — app-ads.txt
+# 대상 앱: 3분 두뇌 러시(kr.jyojyo.brainrush3min), 도파민 농장(com.jyostudio.dopaminefarm)
+# 형식의 마지막 값 f08c47fec0942fa0 은 Google의 인증된 판매자 ID로 고정입니다.
+# 출시 전에 아래 pub-0000000000000000 을 AdMob 콘솔 > 앱 > app-ads.txt 탭에 표시되는
+# 실제 게시자 ID(pub-로 시작하는 16자리)로 바꾼 뒤 이 파일을 저장(커밋)하세요.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
